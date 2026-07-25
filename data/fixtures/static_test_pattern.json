@@ -1,0 +1,12 @@
+﻿{
+  "fixture_id": "FIX_PATTERN_001",
+  "resolution": [4, 4],
+  "channels": 1,
+  "data": [
+    [255, 0, 255, 0],
+    [0, 255, 0, 255],
+    [255, 0, 255, 0],
+    [0, 255, 0, 255]
+  ],
+  "description": "Deterministic 4x4 checkerboard pattern for unit testing spatial algorithms and ingestion pathways."
+}
