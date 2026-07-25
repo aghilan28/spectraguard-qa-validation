@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-25T06:53:28.681160+00:00",
+  "timestamp": "2026-07-25T07:03:47.549753+00:00",
   "manifest_version": "1.0.0",
   "total_entries": 1,
   "valid_entries": 0,
@@ -9,8 +9,7 @@
       "issues": [
         "File not found: data/raw/camera_stream_001.mp4 (raw)",
         "File not found: data/processed/camera_stream_001_split.npy (processed)",
-        "File not found: data/labels/camera_stream_001_bbox.json (labels)",
-        "File not found: data/synthetic/camera_stream_001_fd_05.mp4 (synthetic_frequency_distortion_0.5)"
+        "File not found: data/labels/camera_stream_001_bbox.json (labels)"
       ]
     }
   ]
