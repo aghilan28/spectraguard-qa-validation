@@ -1,0 +1,22 @@
+﻿{
+  "dataset_version": "1.0.0",
+  "generated_at": "2026-07-25T12:00:00Z",
+  "entries": [
+    {
+      "asset_id": "CAM_INTEG_001_RAW",
+      "raw_path": "data/raw/camera_stream_001.mp4",
+      "processed_path": "data/processed/camera_stream_001_split.npy",
+      "synthetic_variants": {
+        "frequency_distortion_0.5": "data/synthetic/camera_stream_001_fd_05.mp4"
+      },
+      "labels_path": "data/labels/camera_stream_001_bbox.json",
+      "metadata": {
+        "camera_id": "HW-SONY-IMX477-V1",
+        "iso": 400,
+        "shutter_speed": "1/60",
+        "environment": "outdoor_daylight",
+        "injected_defect_type": "high_frequency_flicker"
+      }
+    }
+  ]
+}
