@@ -1,0 +1,34 @@
+﻿{
+  "schema_version": "1.0",
+  "asset_id": "CAM_INTEG_001_RAW",
+  "frame_resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "defects": [
+    {
+      "type": "frequency_distortion",
+      "severity": 0.85,
+      "temporal_range_ms": [1000, 2500],
+      "spatial_bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "fft_anomaly_band": [50, 120]
+    },
+    {
+      "type": "physical_tamper_occlusion",
+      "severity": 1.0,
+      "temporal_range_ms": [0, 5000],
+      "spatial_bbox": {
+        "x": 450,
+        "y": 300,
+        "w": 200,
+        "h": 200
+      },
+      "fft_anomaly_band": null
+    }
+  ]
+}
