@@ -1,0 +1,16 @@
+﻿{
+  "event_id": "E3-REC-20260725-001",
+  "hardware_target": "SOC-JETSON-ORIN-NANO",
+  "firmware_version": "v4.2.1-integrity",
+  "capture_profile": {
+    "interface": "MIPI-CSI",
+    "requested_fps": 30,
+    "pixel_format": "RAW10"
+  },
+  "session_telemetry": {
+    "dropped_frames": 0,
+    "average_latency_ms": 1.42,
+    "max_jitter_ms": 0.18
+  },
+  "linked_raw_asset": "data/raw/camera_stream_001.mp4"
+}
